@@ -1,0 +1,10 @@
+# Ignorujemy wirtualne środowisko Pythona (jest ogromne i każdy musi je zainstalować sam)
+snmp_env/
+
+# Ignorujemy pliki tymczasowe i pamięć podręczną Pythona
+__pycache__/
+*.pyc
+
+# Ignorujemy ukryte pliki konfiguracyjne systemu (np. z edytorów tekstu)
+*.swp
+.DS_Store
